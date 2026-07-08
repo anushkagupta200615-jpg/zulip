@@ -170,6 +170,10 @@
         align-items: baseline;
         font-weight: 500;
 
+        .typeahead-guest-indicator {
+            font-weight: normal;
+        }
+
         .decorated-channel-name-wrapper {
             display: inline-flex;
             max-width: 100%;
